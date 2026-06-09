@@ -1,0 +1,7 @@
+[
+  { "id": "bahrain", "name": "Bahrain International Circuit", "baseLapTime": 95.0, "trackLengthKm": 5.412, "overtakingDifficulty": 45, "tyreDegradation": 90, "pitLossTime": 22.0, "incidentRate": 0.08, "safetyCarSensitivity": 0.60, "laps": 57, "weatherVolatility": 5 },
+  { "id": "monaco", "name": "Circuit de Monaco", "baseLapTime": 74.0, "trackLengthKm": 3.337, "overtakingDifficulty": 98, "tyreDegradation": 20, "pitLossTime": 23.5, "incidentRate": 0.18, "safetyCarSensitivity": 0.95, "laps": 78, "weatherVolatility": 20 },
+  { "id": "monza", "name": "Autodromo Nazionale Monza", "baseLapTime": 81.0, "trackLengthKm": 5.793, "overtakingDifficulty": 40, "tyreDegradation": 55, "pitLossTime": 25.0, "incidentRate": 0.12, "safetyCarSensitivity": 0.50, "laps": 53, "weatherVolatility": 30 },
+  { "id": "silverstone", "name": "Silverstone Circuit", "baseLapTime": 88.0, "trackLengthKm": 5.891, "overtakingDifficulty": 55, "tyreDegradation": 85, "pitLossTime": 20.5, "incidentRate": 0.10, "safetyCarSensitivity": 0.65, "laps": 52, "weatherVolatility": 65 },
+  { "id": "spa", "name": "Circuit de Spa-Francorchamps", "baseLapTime": 105.0, "trackLengthKm": 7.004, "overtakingDifficulty": 50, "tyreDegradation": 75, "pitLossTime": 21.0, "incidentRate": 0.15, "safetyCarSensitivity": 0.80, "laps": 44, "weatherVolatility": 90 }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": "soft", "paceBonus": 1.5, "degRatePerLap": 4.5, "maxLifespan": 18 },
+  { "id": "medium", "paceBonus": 0.8, "degRatePerLap": 2.2, "maxLifespan": 30 },
+  { "id": "hard", "paceBonus": 0.0, "degRatePerLap": 1.1, "maxLifespan": 50 }
+]

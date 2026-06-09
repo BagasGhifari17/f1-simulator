@@ -1,0 +1,13 @@
+[
+  { "id": "mercedes", "name": "Mercedes", "carPerformance": 98, "reliability": 96, "pitStopSpeed": 94, "tyreManagement": 95, "strategyQuality": 98 },
+  { "id": "ferrari", "name": "Ferrari", "carPerformance": 96, "reliability": 90, "pitStopSpeed": 96, "tyreManagement": 92, "strategyQuality": 90 },
+  { "id": "mclaren", "name": "McLaren", "carPerformance": 94, "reliability": 93, "pitStopSpeed": 98, "tyreManagement": 91, "strategyQuality": 95 },
+  { "id": "red_bull", "name": "Red Bull Racing", "carPerformance": 91, "reliability": 85, "pitStopSpeed": 99, "tyreManagement": 89, "strategyQuality": 97 },
+  { "id": "alpine", "name": "Alpine", "carPerformance": 86, "reliability": 88, "pitStopSpeed": 85, "tyreManagement": 86, "strategyQuality": 82 },
+  { "id": "racing_bulls", "name": "Racing Bulls", "carPerformance": 85, "reliability": 87, "pitStopSpeed": 90, "tyreManagement": 84, "strategyQuality": 80 },
+  { "id": "haas", "name": "Haas", "carPerformance": 83, "reliability": 84, "pitStopSpeed": 82, "tyreManagement": 80, "strategyQuality": 75 },
+  { "id": "williams", "name": "Williams", "carPerformance": 82, "reliability": 89, "pitStopSpeed": 86, "tyreManagement": 85, "strategyQuality": 85 },
+  { "id": "audi", "name": "Audi", "carPerformance": 81, "reliability": 78, "pitStopSpeed": 84, "tyreManagement": 82, "strategyQuality": 83 },
+  { "id": "aston_martin", "name": "Aston Martin", "carPerformance": 79, "reliability": 82, "pitStopSpeed": 88, "tyreManagement": 83, "strategyQuality": 88 },
+  { "id": "cadillac", "name": "Cadillac", "carPerformance": 77, "reliability": 72, "pitStopSpeed": 80, "tyreManagement": 78, "strategyQuality": 78 }
+]

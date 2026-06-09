@@ -1,0 +1,5 @@
+[
+  { "id": "dry", "paceModifier": 0.0, "incidentMultiplier": 1.0 },
+  { "id": "light_rain", "paceModifier": 6.0, "incidentMultiplier": 1.5 },
+  { "id": "heavy_rain", "paceModifier": 12.0, "incidentMultiplier": 2.5 }
+]
